@@ -18,6 +18,30 @@ namespace KOBELBONJOUR.Properties
 
         private static Settings defaultInstance = ((Settings)(global::System.Configuration.ApplicationSettingsBase.Synchronized(new Settings())));
 
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string CustomBackground
+        {
+            get { return (string)this[nameof(CustomBackground)]; }
+            set { this[nameof(CustomBackground)] = value; }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string SoundFolder
+        {
+            get { return (string)this[nameof(SoundFolder)]; }
+            set { this[nameof(SoundFolder)] = value; }
+        }
+
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string SoundLibrary
+        {
+            get { return (string)this[nameof(SoundLibrary)]; }
+            set { this[nameof(SoundLibrary)] = value; }
+        }
+
         public static Settings Default
         {
             get
