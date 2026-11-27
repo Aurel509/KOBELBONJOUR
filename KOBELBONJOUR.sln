@@ -1,11 +1,14 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.30907.101
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KOBELBONJOUR", "KOBELBONJOUR\KOBELBONJOUR.csproj", "{C59F4FB1-F0AB-491F-9BB0-2E2FAC63A652}"
 EndProject
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SoundBoardInstaller", "SoundBoardInstaller\SoundBoardInstaller.vdproj", "{511F3B21-E341-4E66-B906-F022B828B937}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C59F4FB1-F0AB-491F-9BB0-2E2FAC63A652} = {C59F4FB1-F0AB-491F-9BB0-2E2FAC63A652}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -19,6 +22,7 @@ Global
 		{C59F4FB1-F0AB-491F-9BB0-2E2FAC63A652}.Release|Any CPU.Build.0 = Release|Any CPU
 		{511F3B21-E341-4E66-B906-F022B828B937}.Debug|Any CPU.ActiveCfg = Debug
 		{511F3B21-E341-4E66-B906-F022B828B937}.Release|Any CPU.ActiveCfg = Release
+		{511F3B21-E341-4E66-B906-F022B828B937}.Release|Any CPU.Build.0 = Release
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

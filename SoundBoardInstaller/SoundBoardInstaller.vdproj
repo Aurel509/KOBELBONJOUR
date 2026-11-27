@@ -15,26 +15,38 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_494BC597CB0CA1E6B110D4F34F3374C9"
-        "OwnerKey" = "8:_E25AB5465A7A4A07807B908EF80FFC88"
-        "MsmSig" = "8:_UNDEFINED"
-        }
-        "Entry"
-        {
         "MsmKey" = "8:_E25AB5465A7A4A07807B908EF80FFC88"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_E25AB5465A7A4A07807B908EF80FFC88"
+        "MsmKey" = "8:_F063E491B4EE430C85572D6AAEC3A086"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
         "Entry"
         {
-        "MsmKey" = "8:_UNDEFINED"
-        "OwnerKey" = "8:_494BC597CB0CA1E6B110D4F34F3374C9"
+        "MsmKey" = "8:_AC7AC5BFD85C4CFEB949879562AD99A3"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_CD6A4F3B24844D179CD09EC96440A981"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_79829495CD174199B921BFA83A914BF2"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_D641CB05AC614450ADA35B29EF9AC95C"
+        "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
     }
@@ -125,28 +137,17 @@
                 "Name" = "8:.NET Framework"
                 "Message" = "8:[VSDNETMSG]"
                 "FrameworkVersion" = "8:.NETFramework,Version=v4.7.2"
-                "AllowLaterVersions" = "11:FALSE"
+                "AllowLaterVersions" = "11:TRUE"
                 "InstallUrl" = "8:http://go.microsoft.com/fwlink/?LinkId=863262"
                 }
             }
         }
         "File"
         {
-            "{9F6F8455-1EF1-4B85-886A-4223BCC8E7F7}:_494BC597CB0CA1E6B110D4F34F3374C9"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_E25AB5465A7A4A07807B908EF80FFC88"
             {
-            "AssemblyRegister" = "3:1"
-            "AssemblyIsInGAC" = "11:FALSE"
-            "AssemblyAsmDisplayName" = "8:System.Net.Http, Version=4.2.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
-                "ScatterAssemblies"
-                {
-                    "_494BC597CB0CA1E6B110D4F34F3374C9"
-                    {
-                    "Name" = "8:System.Net.Http.dll"
-                    "Attributes" = "3:512"
-                    }
-                }
-            "SourcePath" = "8:System.Net.Http.dll"
-            "TargetName" = "8:"
+            "SourcePath" = "8:..\\KOBELBONJOUR\\bin\\Release\\KOBELBONJOUR.exe"
+            "TargetName" = "8:KOBELBONJOUR.exe"
             "Tag" = "8:"
             "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
             "Condition" = "8:"
@@ -160,7 +161,107 @@
             "PackageAs" = "3:1"
             "Register" = "3:1"
             "Exclude" = "11:FALSE"
-            "IsDependency" = "11:TRUE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_F063E491B4EE430C85572D6AAEC3A086"
+            {
+            "SourcePath" = "8:..\\KOBELBONJOUR\\bin\\Release\\KOBELBONJOUR.exe.config"
+            "TargetName" = "8:KOBELBONJOUR.exe.config"
+            "Tag" = "8:"
+            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_AC7AC5BFD85C4CFEB949879562AD99A3"
+            {
+            "SourcePath" = "8:..\\KOBELBONJOUR\\bin\\Release\\Microsoft.Xaml.Behaviors.dll"
+            "TargetName" = "8:Microsoft.Xaml.Behaviors.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_CD6A4F3B24844D179CD09EC96440A981"
+            {
+            "SourcePath" = "8:..\\KOBELBONJOUR\\bin\\Release\\ModernWpf.dll"
+            "TargetName" = "8:ModernWpf.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_79829495CD174199B921BFA83A914BF2"
+            {
+            "SourcePath" = "8:..\\KOBELBONJOUR\\bin\\Release\\ModernWpf.Controls.dll"
+            "TargetName" = "8:ModernWpf.Controls.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_D641CB05AC614450ADA35B29EF9AC95C"
+            {
+            "SourcePath" = "8:..\\KOBELBONJOUR\\bin\\Release\\System.ValueTuple.dll"
+            "TargetName" = "8:System.ValueTuple.dll"
+            "Tag" = "8:"
+            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
             "IsolateTo" = "8:"
             }
         }
@@ -219,15 +320,15 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:SoundBoard de qualité"
-        "ProductCode" = "8:{74EEFC4E-1E15-4A25-9857-9BB2B4A02AA2}"
-        "PackageCode" = "8:{593DC211-8405-4625-86F7-8E29E51DACB6}"
+        "ProductCode" = "8:{D22A3D06-450C-40B0-BE87-D7C6E4D468B5}"
+        "PackageCode" = "8:{8AA2EE4D-5CE9-4B52-B411-D208478701EA}"
         "UpgradeCode" = "8:{67185C1F-E860-49BA-86D6-FB94DC63EA89}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
-        "ProductVersion" = "8:1.0.1"
+        "ProductVersion" = "8:1.0.2"
         "Manufacturer" = "8:Dawnwell Inc."
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
@@ -753,62 +854,6 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_E25AB5465A7A4A07807B908EF80FFC88"
-            {
-            "SourcePath" = "8:..\\KOBELBONJOUR\\obj\\Debug\\KOBELBONJOUR.exe"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:"
-            "OutputGroupCanonicalName" = "8:Built"
-            "OutputProjectGuid" = "8:{C59F4FB1-F0AB-491F-9BB0-2E2FAC63A652}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_F063E491B4EE430C85572D6AAEC3A086"
-            {
-            "SourcePath" = "8:"
-            "TargetName" = "8:"
-            "Tag" = "8:"
-            "Folder" = "8:_04CADF8DABB04F3BA7CAFBCCB1A79130"
-            "Condition" = "8:"
-            "Transitive" = "11:FALSE"
-            "Vital" = "11:TRUE"
-            "ReadOnly" = "11:FALSE"
-            "Hidden" = "11:FALSE"
-            "System" = "11:FALSE"
-            "Permanent" = "11:FALSE"
-            "SharedLegacy" = "11:FALSE"
-            "PackageAs" = "3:1"
-            "Register" = "3:1"
-            "Exclude" = "11:FALSE"
-            "IsDependency" = "11:FALSE"
-            "IsolateTo" = "8:"
-            "ProjectOutputGroupRegister" = "3:1"
-            "OutputConfiguration" = "8:"
-            "OutputGroupCanonicalName" = "8:ContentFiles"
-            "OutputProjectGuid" = "8:{C59F4FB1-F0AB-491F-9BB0-2E2FAC63A652}"
-            "ShowKeyOutput" = "11:TRUE"
-                "ExcludeFilters"
-                {
-                }
-            }
         }
     }
 }
